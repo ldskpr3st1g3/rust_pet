@@ -23,8 +23,10 @@ pub struct LoginRequest {
     pub password: String,
 }
 
-#[derive(Debug, Serialize)]
+#[derive(serde::Serialize)]
 pub struct AuthResponse {
     pub token: String,
     pub user_id: i64,
+    pub username: String,
+    pub role: String,
 }
